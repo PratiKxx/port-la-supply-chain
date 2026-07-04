@@ -1,0 +1,4 @@
+service_level_pct,safety_stock_units,days_of_cover,holding_cost_per_year_usd
+90.0,2979,9.1,37241
+95.0,4091,12.5,51140
+99.0,6477,19.7,80965

@@ -1,0 +1,35 @@
+SARIMA(2, 1, 2)x(1, 0, 1, 12)
+Selected by: D from seasonal strength (0.392), d from KPSS ladder [(0, np.float64(0.646), np.float64(0.018)), (1, np.float64(0.096), np.float64(0.1))], (p,q,P,Q) by AIC grid (see sarima_grid.csv)
+AIC: 2954.6
+Ljung-Box lag-12 p: 0.608
+Backtest MAPE (12 rolling origins, 1-step): SARIMA 7.2% vs seasonal-naive 8.4%
+SARIMA BEATS seasonal-naive
+                                      SARIMAX Results                                       
+============================================================================================
+Dep. Variable:                       loaded_imports   No. Observations:                  137
+Model:             SARIMAX(2, 1, 2)x(1, 0, [1], 12)   Log Likelihood               -1470.309
+Date:                              Sat, 04 Jul 2026   AIC                           2954.617
+Time:                                      03:03:51   BIC                           2974.188
+Sample:                                  01-01-2015   HQIC                          2962.566
+                                       - 05-01-2026                                         
+Covariance Type:                                opg                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+ar.L1         -0.3015      0.083     -3.628      0.000      -0.464      -0.139
+ar.L2          0.5236      0.107      4.890      0.000       0.314       0.733
+ma.L1         -0.0734      0.084     -0.877      0.380      -0.237       0.091
+ma.L2         -0.9489      0.061    -15.675      0.000      -1.068      -0.830
+ar.S.L12       0.4509      0.158      2.845      0.004       0.140       0.762
+ma.S.L12      -0.2132      0.187     -1.141      0.254      -0.579       0.153
+sigma2      2.512e+09   3.71e-11   6.78e+19      0.000    2.51e+09    2.51e+09
+===================================================================================
+Ljung-Box (L1) (Q):                   1.47   Jarque-Bera (JB):                 6.86
+Prob(Q):                              0.22   Prob(JB):                         0.03
+Heteroskedasticity (H):               1.10   Skew:                            -0.48
+Prob(H) (two-sided):                  0.77   Kurtosis:                         3.67
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).
+[2] Covariance matrix is singular or near-singular, with condition number 4.8e+36. Standard errors may be unstable.
